@@ -61,6 +61,23 @@ Open the printed localhost URL. Sign up with an email/password, and you're in.
 From then on, any time you want to update the app, push new commits to GitHub and Vercel
 redeploys automatically.
 
+## 5. Install it as an app (PWA)
+
+This project includes a web app manifest and service worker, so once it's deployed on Vercel
+(regular `http://localhost` works too, but install prompts need a real HTTPS domain to show up
+reliably on most browsers/phones):
+
+**Android (Chrome):** open your Vercel URL → tap the **⋮** menu → **Install app** (or you may get
+an automatic install banner). It installs with its own icon, opens full-screen, no browser bar.
+
+**iPhone/iPad (Safari):** open your Vercel URL → tap the **Share** icon → **Add to Home Screen**.
+Safari doesn't show a native "Install" prompt the way Chrome does, but this achieves the same
+result — a home screen icon that opens full-screen.
+
+**Desktop (Chrome/Edge):** open your Vercel URL → look for an **install icon** (a small monitor
+with a down arrow) in the address bar → click it → **Install**. It'll open in its own window and
+appear in your Start Menu/Applications, just like a native app.
+
 ## Notes
 
 - Each user's data is one JSON row in the `user_finance_data` table — your transactions,
